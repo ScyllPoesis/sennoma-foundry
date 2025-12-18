@@ -1,0 +1,16 @@
+# IDE
+.idea/
+.vs/
+.vscode/
+
+# Node Modules
+node_modules/
+npm-debug.log
+
+# Foundry
+*.lock
+foundry-config.yaml
+foundry
+
+# Boilerplate
+build/

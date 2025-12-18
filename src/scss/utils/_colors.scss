@@ -1,0 +1,29 @@
+:root {
+  --sennoma-c-dark: #191813;
+  --sennoma-c-faint: #c9c7b8;
+  --sennoma-c-beige: #b5b3a4;
+  --sennoma-c-tan: #444444;
+  --sennoma-c-white: #ffffff;
+  --sennoma-c-black: #000000;
+  --sennoma-c-groove: #eeede0;
+}
+
+.theme-dark {
+  --sennoma-c-dark: #c9c7b8;
+  --sennoma-c-faint: #191813;
+  --sennoma-c-beige: #444444;
+  --sennoma-c-tan: #b5b3a4;
+  --sennoma-c-white: #000000;
+  --sennoma-c-black: #ffffff;
+  --sennoma-c-groove: #11121f;
+}
+
+$c-white: var(--sennoma-c-white);
+$c-black: var(--sennoma-c-black);
+
+$c-dark: var(--sennoma-c-dark);
+$c-faint: var(--sennoma-c-faint);
+$c-beige: var(--sennoma-c-beige);
+$c-tan: var(--sennoma-c-tan);
+
+$c-groove: var(--sennoma-c-groove);

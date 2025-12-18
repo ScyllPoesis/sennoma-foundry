@@ -1,0 +1,78 @@
+{
+  "id": "sennoma",
+  "title": "Project SenNoma",
+  "description": "A simple system for The Project SenNoma playtest, on FoundryVTT.",
+  "authors": [
+    {
+      "name": "Kairos Kalypso",
+      "discord": "scyll"
+    }
+  ],
+  "documentTypes": {
+    "Actor": {
+        "character": {
+            "htmlFields": ["biography"]
+        },
+        "npc": {
+            "htmlFields": ["biography"]
+        }
+    },
+    "Item": {
+        "feature": {
+            "htmlFields": ["description"]
+        },
+        "gear": {
+            "htmlFields": ["description"]
+        },
+        "spell": {
+            "htmlFields": ["description"]
+        }
+    }
+  },
+  "flags": {
+    "hotReload": {
+      "extensions": ["css", "html", "hbs", "json"],
+      "paths": ["css", "lang", "templates"]
+    }
+  },
+  "url": "TODO: Replace this with a link to your public repository",
+  "license": "LICENSE.txt",
+  "readme": "README.md",
+  "bugs": "TODO: Replace this with a link to file issues or tickets",
+  "changelog": "CHANGELOG.md",
+  "media": [
+    {
+      "type": "setup",
+      "url": "systems/sennoma/assets/anvil-impact.png",
+      "thumbnail": "systems/sennoma/assets/anvil-impact.png"
+    }
+  ],
+  "version": "0.1.0",
+  "compatibility": {
+    "minimum": "13.339",
+    "verified": "13.339"
+  },
+  "esmodules": ["module/sennoma.mjs"],
+  "styles": ["css/sennoma.css"],
+  "languages": [
+    {
+      "lang": "en",
+      "name": "English",
+      "path": "lang/en.json"
+    }
+  ],
+  "packs": [],
+  "packFolders": [],
+  "socket": false,
+  "manifest": "TODO: Replace this with a link to the /latest release system.json so people can receive updates after they've installed the system",
+  "download": "TODO: This must link to a .zip file of the current version",
+  "background": "systems/sennoma/assets/anvil-impact.png",
+  "grid": {
+    "type": 1,
+    "distance": 5,
+    "units": "ft",
+    "diagonals": 0
+  },
+  "primaryTokenAttribute": "health",
+  "secondaryTokenAttribute": "power"
+}
